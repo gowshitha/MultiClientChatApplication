@@ -1,0 +1,15 @@
+1. To establish the server : python3 chat_server.py 
+
+2. To start the clients and connect it to the servers port: python3 chat_client.py <servhost> <servport>
+
+3. Example implementation: 
+python3 chat_server.py
+Chat server is running on localhost:('127.0.0.1', 44801)
+In a different window: 
+python3 chat_client.py 0.0.0.0 44801
+enter your username: <username>
+<send broadcast message>
+
+4. Port number is automatically assigned by the system.
+
+
